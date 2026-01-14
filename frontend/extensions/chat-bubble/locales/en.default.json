@@ -1,0 +1,15 @@
+{
+  "syntra_ai": {
+    "title": "Syntra AI",
+    "settings": {
+      "api_base_url": {
+        "label": "API Server URL",
+        "info": "The base URL of the agent server API"
+      },
+      "agent_theme_color": {
+        "label": "Theme Color"
+      }
+    }
+  }
+}
+

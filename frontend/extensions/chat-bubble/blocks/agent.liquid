@@ -1,0 +1,29 @@
+{{ 'syntra-chat.css' | asset_url | stylesheet_tag }}
+
+<script>
+  window.SyntraChatConfig = {
+    apiBaseUrl: '{{ block.settings.api_base_url }}',
+    shopifyDomain: '{{ shop.permanent_domain | prepend: "https://" }}'
+  };
+</script>
+
+<script src="{{ 'syntra-chat.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Syntra AI Chat",
+  "target": "body",
+  "settings": [
+    {
+      "type": "text",
+      "id": "api_base_url",
+      "label": "API Server URL",
+      "default": "http://localhost:8000",
+      "info": "The base URL of the agent server API (e.g., https://your-server.run.app)"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["*"]
+  }
+}
+{% endschema %}

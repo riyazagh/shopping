@@ -1,0 +1,26 @@
+{
+  "name": "syntra-chat-widget",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:deploy": "tsc -b && vite build && cp dist/syntra-chat.iife.js ../frontend/extensions/chat-bubble/assets/syntra-chat.js && cp dist/syntra-chat.css ../frontend/extensions/chat-bubble/assets/syntra-chat.css",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "daisyui": "^5.5.14",
+    "lucide-preact": "^0.562.0",
+    "preact": "^10.27.2",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.2",
+    "@types/node": "^24.10.4",
+    "terser": "^5.39.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  }
+}

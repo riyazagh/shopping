@@ -1,0 +1,27 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "ca6e23945220d974f1a14108b4e5c2d2"
+name = "Syntra AI"
+application_url = "https://syntra-ai-beta-390097820119.us-central1.run.app"
+embedded = true
+handle = "syntra-ai-beta"
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2025-10"
+
+[[webhooks.subscriptions]]
+compliance_topics = ["customers/data_request", "customers/redact", "shop/redact"]
+uri = "pubsub://autonomousshoppingagent:shopify-"
+
+[access_scopes]
+scopes = "read_products, unauthenticated_read_product_listings, unauthenticated_read_checkouts, unauthenticated_write_checkouts"
+
+[auth]
+redirect_urls = [
+  "https://syntra-ai-beta-390097820119.us-central1.run.app/auth/callback",
+  "https://syntra-ai-beta-390097820119.us-central1.run.app/auth",
+  "https://syntra-ai-beta-390097820119.us-central1.run.app/app"
+]

@@ -1,0 +1,31 @@
+{
+  "message": "Here are some posters you might like!",
+  "products": {
+    "products": [
+      {
+        "product_id": "gid://shopify/Product/9425361404145",
+        "title": "Raspberries",
+        "description": "...",
+        "url": "https://oh-tiny-store.myshopify.com/products/raspberries",
+        "image_url": "https://cdn.shopify.com/.../raspberries.jpg",
+        "price_range": { "min": "8.0", "max": "8.0", "currency": "CAD" },
+        "product_type": "",
+        "tags": [],
+        "variants": [
+          {
+            "variant_id": "...",
+            "title": "Default Title",
+            "price": "8.0",
+            "currency": "CAD",
+            "image_url": "...",
+            "available": true
+          }
+        ]
+      }
+    ]
+  },
+  "suggestedPrompts": {
+    "type": "suggestions",
+    "payload": ["Show me more posters", "What's on sale?"]
+  }
+}
